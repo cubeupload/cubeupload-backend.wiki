@@ -29,6 +29,7 @@ These endpoints cover working with cubeupload's backend API.
 |session/:id         |DELETE  |A            |Delete a session by ID. This will log the user off.
 |tranlog             |GET     |A, M         |Get a paginated list of transaction log messages
 |tranlog/:id         |GET     |A, M         |Get detailed info about the requested transaction log ID
+|upload/check/:ticket|GET     |A, M, U      |Check the status of an upload ticket
 |upload/stage        |GET     |A, M, U      |Obtain an upload ticket from the API.
 |upload/:ticket      |POST    |A, M, U      |Send multipart/form-data to upload an image.
 |users               |GET     |A, M         |Get a paginated list of users

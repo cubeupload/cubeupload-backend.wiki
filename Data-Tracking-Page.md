@@ -15,25 +15,25 @@ Using this to keep track of how far data models are progressing.
 
 # Relationships
 ## AbuseReport
-* handling_user() : belongsTo('User')
-* reporting_user() : belongsTo('User')
+* actioner() : belongsTo('User')
+* reporter() : belongsTo('User')
 * images() : belongsToMany('Image')
 * bans() : belongsToMany('Ban')
 
 ## Album
-* user() : belongsTo('User')
+* creator() : belongsTo('User')
 * images() : hasMany('Image')
 
 ## Ban
-* creator_user() : belongsTo('User')
-* banned_user() : belongsTo('User')
+* creator() : belongsTo('User')
+* recipient() : belongsTo('User')
 
 ## Image
 * album() : belongsTo('Album')
-* uploader() : belongsTo('User')
+* creator() : belongsTo('User')
 
 ## Message
-* creator_user() : belongsTo('User')
+* creator() : belongsTo('User')
 
 ## Session
 * user() : belongsTo('User')

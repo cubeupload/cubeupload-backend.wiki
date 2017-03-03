@@ -16,7 +16,7 @@ A user account registered to the service.
 |registration_ip     |ipAddress      |IP address at the point of registration.
 |access_level        |tinyInt        |Access level. 1 = User, 5 = Mod, 9 = Admin
 |metadata            |string         |JSON string of metadata such as settings and IP addresses.
-|**remember_token**  |string         |**Remember token field, to be researched**
+|remember_token      |string         |Remember token field. **Check if necessary for JWT.**
 |created_at          |datetime       |Date the user was created.
 |updated_at          |datetime       |Date of the last update to the user's record.  
 
@@ -33,7 +33,7 @@ A user account registered to the service.
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
 |id                  |int            |Unique identifier
-|user_id             |int            |ID of the user who owns the album.
+|creator_id          |int            |ID of the user who created the album.
 |name                |string         |Name of the album.
 |slug                |string         |Name of the album but URL friendly.
 |description         |string         |Description text of the album.
@@ -46,7 +46,7 @@ A user account registered to the service.
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
 |id                  |int            |Unique identifier
-|user_id             |int            |ID of the user who owns the album.
+|creator_id          |int            |ID of the user who created the image.
 |album_id            |int            |ID of the album this image belongs to.
 |name                |string         |Name of the image.
 |description         |string         |Description text of the image.
@@ -59,11 +59,11 @@ A user account registered to the service.
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
 |id                  |int            |Unique identifier
-|user_id             |int            |ID of the user who created the ban.
+|creator_id          |int            |ID of the user who issued the ban.
 |reason              |string         |Reason shown to the user or IP
 |notes               |string         |Internal notes for reference
 |type                |enum           |The type of entity the ban applies to (ip or user).
-|banned_user_id      |int            |The ID of the user the ban applies to.
+|recipient_id        |int            |The ID of the user the ban applies to.
 |banned_ip           |string         |The IP address the ban applies to.
 |created_at          |datetime       |Date the user was created.
 |updated_at          |datetime       |Date of the last update to the user's record.  
@@ -74,7 +74,7 @@ A user account registered to the service.
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
 |id                  |int            |Unique identifier
-|user_id             |int            |ID of the user who created the message (if not anonymous).
+|creator_id          |int            |ID of the user who created the message (if not anonymous).
 |title               |string         |Title of the message
 |text                |string         |Text of the message.
 |status              |enum           |Status of the message, unread or read.
@@ -82,12 +82,12 @@ A user account registered to the service.
 |updated_at          |datetime       |Date of the last update to the record.  
 
 
-### Abuse
+### AbuseReport
 
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
 |id                  |int            |Unique identifier
-|user_id             |int            |ID of the user who raised the abuse message (if not anonymous).
+|creator_id          |int            |ID of the user who raised the abuse message (if not anonymous).
 |name                |string         |Name of the submitter.
 |text                |string         |Text of the abuse message.
 |description         |string         |Description text of the album.

@@ -1,8 +1,8 @@
-## Data Models
+# Data Models
 
 Data types are Eloquent types.
 
-### User
+## User
 A user account registered to the service.
 
 **Database fields**
@@ -23,27 +23,26 @@ A user account registered to the service.
 
 **Methods**
 
-`isModerator()` returns true if the user has moderator capabilities.
-
-`isAdmin()` returns true if the user has administrator capabilities.
+|Method             |Notes
+|-------------------|-----
+|isModerator()      |Returns true if the user has moderator capabilities.
+|isAdmin()          |Returns true if the user has administrator capabilities.
 
 
 **Relationships**
 
-`albums()` hasMany -> Album.
-
-`images()` hasMany -> Image.
-
-`abuse_reports()` hasMany -> AbuseReport.
-
-`bans()` hasMany -> Ban.
-
-`messages()` hasMany -> Message.
-
-`transactions()` hasMany -> Transaction.
+|Method             |Type         |Model
+|-------------------|-------------|-----
+|albums()           |hasMany      |[Album](#album)
+|images()           |hasMany      |[Image](#image)
+|abuse_reports()    |hasMany      |[AbuseReport](#abuse-report)
+|bans()             |hasMany      |[Ban](#ban)
+|messages()         |hasMany      |[Message](#message)
+|transactions()     |hasMany      |[Transaction](#message)
+|creator()          |belongsTo    |[User](#user)
 
 
-### Album
+## Album
 
 |Field               |Type           |Purpose
 |--------------------|---------------|-------
@@ -54,6 +53,17 @@ A user account registered to the service.
 |description         |string         |Description text of the album.
 |created_at          |datetime       |Date the user was created.
 |updated_at          |datetime       |Date of the last update to the user's record.  
+
+**Methods**
+
+_None_
+
+**Relationships**
+
+|Method             |Type         |Model
+|-------------------|-------------|-----
+|images()           |hasMany      |[Image](#image)
+|creator()          |belongsTo    |[User](#user)
 
 
 ### Image

@@ -2,16 +2,16 @@
 
 Using this to keep track of how far data models are progressing.
 
-|Model          |Wiki doc|DB fields|Eloquent model|Relationships|
-|---------------|--------|---------|--------------|-------------|
-|AbuseReport    |        |         |              |             |
-|Album          |        |         |              |             |
-|Ban            |        |         |              |             |
-|Image          |        |         |              |             |
-|Message        |        |         |              |             |
-|Session        |        |         |              |             |
-|TransactionLog |        |         |              |             |
-|User           |x       |x        |x             |             |
+|Model          |Wiki doc|DB fields|Eloquent model|Tests|Relationships|Policy
+|---------------|--------|---------|--------------|-----|-------------|------
+|AbuseReport    |        |         |              |     |             |
+|Album          |        |         |              |     |             |
+|Ban            |        |         |              |     |             |
+|Image          |        |         |              |     |             |
+|Message        |        |         |              |     |             |
+|Session        |        |         |              |     |             |
+|TransactionLog |        |         |              |     |             |
+|User           |x       |x        |x             |     |             |
 
 # Relationships
 ## AbuseReport

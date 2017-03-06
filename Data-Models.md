@@ -28,6 +28,15 @@ A user account registered to the service.
 `isAdmin()` returns true if the user has administrator capabilities.
 
 
+**Relationships**
+`albums()` hasMany -> Album.
+`images()` hasMany -> Image.
+`abuse_reports()` hasMany -> AbuseReport.
+`bans()` hasMany -> Ban.
+`messages()` hasMany -> Message.
+`transactions()` hasMany -> Transaction.
+
+
 ### Album
 
 |Field               |Type           |Purpose

@@ -29,11 +29,17 @@ A user account registered to the service.
 
 
 **Relationships**
+
 `albums()` hasMany -> Album.
+
 `images()` hasMany -> Image.
+
 `abuse_reports()` hasMany -> AbuseReport.
+
 `bans()` hasMany -> Ban.
+
 `messages()` hasMany -> Message.
+
 `transactions()` hasMany -> Transaction.
 
 

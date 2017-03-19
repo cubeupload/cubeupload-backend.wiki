@@ -8,7 +8,7 @@ These endpoints cover working with cubeupload's backend API.
 |album/:id           |GET     |A, M, U      |Get detailed info about an album by ID
 |album/:id           |PUT     |A, M, U      |Update database fields by album ID
 |album/:id           |DELETE  |A, M, U      |Delete an album by ID
-|auth                |POST    |A, M, U      |Send a username & password to receive a web token (probably?)
+|auth/login          |POST    |A, M, U      |Send a username & password to receive a web token (probably?)
 |auth/check          |GET     |A, M, U      |Check whether the supplied auth token is valid
 |bans                |GET     |A, M         |Get a paginated list of ban entries
 |bans                |POST    |A, M         |Create a new ban object in DB and return it
